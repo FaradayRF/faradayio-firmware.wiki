@@ -65,3 +65,5 @@ board.h  buttons.h  periph_conf.h
 * `buttons.h` - Defines the button port pins in use
 * 'periph_conf.h` - Defines the peripheral device hardware such as UART port pins
 
+Per the RIOT-OS GitHub they recommend a standard `mspgcc` and `mspdebug` program use for compiling and programming.
+https://github.com/RIOT-OS/RIOT/wiki/Family:-MSP430
