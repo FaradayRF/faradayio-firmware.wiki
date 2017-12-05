@@ -4,15 +4,19 @@ TBD
 
 RIOT-OS Tutorial Notes
 
-### Installation
+## Installation
 
 * I needed to enabled virtualization in my BIOS prior to running Vagrant due to the VM for RIOT being 64 bit. RIOT VM kept crashing on bootup after `vagrant up` and never getting to ssh boot.
 
-### Tutorial
-* Task-01
-  * Easy, self-explanatory.
-* Task-02
-  * Echo command handler creation was a bit tricky at first but very simple:
+## Tutorial
+### Task-01
+
+Easy, self-explanatory.
+
+
+## Task-02
+The first part of this task was to create a new `echo` command handler and was a bit tricky at first but very simple:
+
 ``` C
 #include <stdio.h>
 #include <string.h>
@@ -47,4 +51,17 @@ int main(void)
 }
 
 ```
+
+This was followed by asking to control hardware by importing a `board.h` and I'm not sure how to do this. I think I need to get either Faraday, an MSP430 launchpad, or other properly being "flashed" from this RIOT-OS compiler, linker, and programmer. 
+
+In the `RIOT` source folder there is already support for both MSP430's (`msb-430`) and the CC430f6137 as listed in the `chronos` folder.
+
+``` bash
+vagrant@vagrant:~/Tutorials/RIOT/boards/chronos$ ls include/
+board.h  buttons.h  periph_conf.h
+```
+
+* `board.h` - General board description and hardware such as timers, clocks, etc...
+* `buttons.h` - Defines the button port pins in use
+* 'periph_conf.h` - Defines the peripheral device hardware such as UART port pins
 
