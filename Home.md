@@ -67,3 +67,5 @@ board.h  buttons.h  periph_conf.h
 
 Per the RIOT-OS GitHub they recommend a standard `mspgcc` and `mspdebug` program use for compiling and programming.
 https://github.com/RIOT-OS/RIOT/wiki/Family:-MSP430
+
+OK I installed `gcc-msp430` and `mspdebug`.
