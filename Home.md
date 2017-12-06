@@ -76,3 +76,7 @@ I need to learn how to:
 * Compile with MSP-GCC
 * Use MSPFET with mspdebug
 * Implement this with RIOT-OS tools
+
+
+https://electronics.stackexchange.com/questions/43267/msp430-programming-under-linux-mspdebug-fails-to-connect-to-programmer
+
