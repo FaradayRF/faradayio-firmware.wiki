@@ -69,3 +69,10 @@ Per the RIOT-OS GitHub they recommend a standard `mspgcc` and `mspdebug` program
 https://github.com/RIOT-OS/RIOT/wiki/Family:-MSP430
 
 OK I installed `gcc-msp430` and `mspdebug`.
+
+Might want to follow: https://mycontraption.com/programming-the-msp430-launchpad-on-ubuntu/ 
+
+I need to learn how to:
+* Compile with MSP-GCC
+* Use MSPFET with mspdebug
+* Implement this with RIOT-OS tools
