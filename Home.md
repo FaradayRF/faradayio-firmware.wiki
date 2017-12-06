@@ -80,3 +80,26 @@ I need to learn how to:
 
 https://electronics.stackexchange.com/questions/43267/msp430-programming-under-linux-mspdebug-fails-to-connect-to-programmer
 
+Hitting some snags...
+``` bash
+brent@brent-580-005t:~$ lsusb
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 001 Device 004: ID 8087:0aa7 Intel Corp. 
+Bus 001 Device 003: ID 0bda:0153 Realtek Semiconductor Corp. Mass Storage Device
+Bus 001 Device 006: ID 2047:0014 Texas Instruments 
+Bus 001 Device 002: ID 046d:c52b Logitech, Inc. Unifying Receiver
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+brent@brent-580-005t:~$ sudo mspdebug uif -jU 1:6
+MSPDebug version 0.22 - debugging tool for MSP430 MCUs
+Copyright (C) 2009-2013 Daniel Beer <dlbeer@gmail.com>
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Searching for firmware for TI3410...
+    - checking /usr/lib//mspdebug/ti_3410.fw.ihex
+Loaded 13765 byte firmware image (checksum = 0xb5)
+Starting download...
+ti3410: warning: can't detach kernel driver: No data available
+ti3410: bulk write failed: No such file or directory
+ti3410: firmware download failed
+```
